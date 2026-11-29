@@ -17,4 +17,3 @@ jobs:
         run: |
           cd docker-website
           docker build -t mywebsite:test .
-
